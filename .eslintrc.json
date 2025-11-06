@@ -1,0 +1,32 @@
+{
+  "env": {
+    "es2022": true,
+    "node": true
+  },
+  "extends": [
+    "eslint:recommended"
+  ],
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "script"
+  },
+  "globals": {
+    "$input": "readonly",
+    "$json": "readonly",
+    "$node": "readonly",
+    "$workflow": "readonly",
+    "$execution": "readonly",
+    "$items": "readonly",
+    "$item": "readonly",
+    "$binary": "readonly",
+    "$position": "readonly",
+    "$thisItem": "readonly",
+    "$thisItemIndex": "readonly",
+    "$now": "readonly",
+    "$today": "readonly",
+    "$jmespath": "readonly"
+  },
+  "rules": {
+    "no-undef": "error"
+  }
+}
